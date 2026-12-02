@@ -1,0 +1,10 @@
+Hello! I'm Dionysis, but online I usually go by dgrig or Erethon.
+
+My tech interests lie in security, infrastructure, radio communications, mesh
+networks and embedded systems. I like to automate as many things as I can, as
+well as have everything defined as code and make things reproducible and
+documented. I believe in decentralization and the open web. I self-host a number
+of services for myself, friends and family and wish to help more people do the
+same.
+
+You can find more information about me on my [[https://blog.erethon.com][blog]] or my [[https://about.erethon.com/][about page]].
